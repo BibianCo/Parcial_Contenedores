@@ -1,0 +1,28 @@
+{
+    "title": "Disk",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "integer",
+        "description": "Identificador único del disco"
+      },
+      "title": {
+        "type": "string",
+        "description": "Título del disco"
+      },
+      "singer": {
+        "type": "string",
+        "description": "Nombre del artista o grupo musical"
+      },
+      "year": {
+        "type": "integer",
+        "description": "Año de lanzamiento del disco"
+      },
+      "price": {
+        "type": "number",
+        "description": "Precio del disco"
+      }
+    },
+    "required": ["title", "singer", "year", "price"]
+}
+  
